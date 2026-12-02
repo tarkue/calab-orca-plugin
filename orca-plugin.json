@@ -3,7 +3,7 @@
   "publisher": "local-calab",
   "id": "calab-tasks",
   "name": "Calab",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Работа с задачами Calab через Codex MCP в терминале Orca.",
   "engines": {"orca": ">=1.4.218"},
   "pluginApi": 1,

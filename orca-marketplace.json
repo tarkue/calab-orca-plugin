@@ -7,7 +7,7 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/tarkue/calab-orca-plugin.git",
-        "ref": "v0.1.0"
+        "ref": "v0.2.0"
       },
       "description": "Работа с карточками Calab из панели Orca через Codex MCP.",
       "categories": ["integrations"]
