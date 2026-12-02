@@ -1,0 +1,12 @@
+{
+  "manifestVersion": 1,
+  "publisher": "local-calab",
+  "id": "calab-tasks",
+  "name": "Calab",
+  "version": "0.1.0",
+  "description": "Работа с задачами Calab через Codex MCP в терминале Orca.",
+  "engines": {"orca": ">=1.4.218"},
+  "pluginApi": 1,
+  "contributes": {"panels": [{"id":"tasks","title":"Calab","entry":"panel.html"}]},
+  "capabilities": [{"kind":"workspace:read"},{"kind":"terminal:send"}]
+}
