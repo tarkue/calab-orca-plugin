@@ -8,7 +8,11 @@
 2. Введите Git URL `https://github.com/tarkue/calab-orca-plugin.git`, в поле **Ref** укажите `main` и сохраните источник.
 3. Во вкладке **All** найдите **Calab** и нажмите **Install**. Разрешите чтение контекста worktree и вставку команды в выбранный терминал.
 
-Для прямой установки через **Install plugin → Git URL** используйте тот же адрес и ref `v0.2.0`.
+Для прямой установки через **Install plugin → Git URL** вставьте в поле **Repository URL with #ref** всю строку целиком:
+
+```text
+https://github.com/tarkue/calab-orca-plugin.git#0.2.0
+```
 
 ## Вход внутри Orca на macOS
 
