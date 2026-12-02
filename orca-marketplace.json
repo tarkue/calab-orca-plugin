@@ -1,0 +1,16 @@
+{
+  "name": "Calab для Orca",
+  "owner": "tarkue",
+  "plugins": [
+    {
+      "id": "local-calab.calab-tasks",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/tarkue/calab-orca-plugin.git",
+        "ref": "v0.1.0"
+      },
+      "description": "Работа с карточками Calab из панели Orca через Codex MCP.",
+      "categories": ["integrations"]
+    }
+  ]
+}
